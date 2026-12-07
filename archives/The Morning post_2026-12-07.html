@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The eskillsai Morning Post — Monday, December 7, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#EEF0F8;color:#1B1E3A;font-family:'Manrope',system-ui,Arial,sans-serif;padding:20px;line-height:1.5}
+.card{max-width:900px;margin:0 auto;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 4px 32px rgba(0,0,0,.10)}
+.hdr{display:flex;align-items:center;justify-content:space-between;padding:26px 38px 22px;background:#fff;flex-wrap:wrap;gap:12px}
+.hdr img,.hdr .logo{height:68px;width:auto;display:block}
+.hdr-r{text-align:right}
+.hdr-tag{display:block;font-size:19px;font-weight:800;color:#0B0F3B;letter-spacing:-.5px}
+.hdr-date{display:block;font-size:13px;color:#5A5F7D;margin-top:3px}
+.bar{height:8px;background:linear-gradient(90deg,#0A6CFF,#7B2CFF,#FF6A00)}
+.hero{background:linear-gradient(135deg,#0B0F3B,#2A1C8F 60%,#7B2CFF);color:#fff;padding:36px 38px 32px}
+.tag{display:inline-block;background:#FF6A00;color:#fff;font-weight:700;font-size:12px;padding:4px 15px;border-radius:99px;margin-bottom:12px}
+.hero h1{font-size:23px;line-height:1.25;font-weight:800;margin-bottom:12px}
+.hero h1 a{color:#fff;text-decoration:none}
+.hero p{font-size:14px;line-height:1.65;color:#D9DBFF}
+.body{padding:8px 38px 30px}
+.sec{padding-top:24px}
+.sec-h{display:flex;align-items:center;gap:11px;font-size:18px;font-weight:800;color:#1B1E3A;margin-bottom:3px}
+.sec-h i{display:block;width:6px;height:24px;border-radius:3px;flex-shrink:0}
+.item{border-top:1px solid #DDE0EE;padding:13px 0}
+.src{font-size:11px;font-weight:700;color:#7B2CFF;margin-bottom:2px}
+.ih{font-size:16px;font-weight:800;line-height:1.3;margin-bottom:4px}
+.ih a{color:#1B1E3A;text-decoration:none}
+.ih a:hover{color:#0A6CFF;text-decoration:underline}
+.is{font-size:13px;line-height:1.6;color:#5A5F7D}
+.qotd{margin-top:24px;background:#F4F2FF;border-left:7px solid #FF6A00;border-radius:10px;padding:18px 22px}
+.qotd b{display:block;font-size:14px;font-weight:800;margin-bottom:4px}
+.qotd p{font-size:13px;line-height:1.65}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;background:#0B0F3B;color:#fff;padding:26px 38px;flex-wrap:wrap;gap:14px}
+.foot small{display:block;font-size:11px;color:#AEB3E8;text-transform:uppercase;letter-spacing:.06em;margin-bottom:3px}
+.foot .nm{display:block;font-size:18px;font-weight:800;margin-bottom:5px}
+.foot .dl{display:block;font-size:12px;color:#D9DBFF;line-height:1.55}
+.foot .li{display:block;margin-top:8px;font-size:13px;font-weight:700}
+.foot .li a{color:#FF8A3D;text-decoration:none}
+.foot-site{font-size:16px;font-weight:700}
+.foot-site a{color:#FF8A3D;text-decoration:none}
+@media(max-width:600px){.hdr,.body,.foot{padding-left:16px;padding-right:16px}.hero{padding:22px 16px}.hdr img,.hdr .logo{height:48px}.hdr-tag{font-size:14px}.hero h1{font-size:18px}}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="hdr">
+  <a href="https://eskillsai.com/" target="_blank" rel="noopener">
+    <svg class="logo" viewBox="0 0 330 80" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="eskillsai.com — Learn · Build · Grow">
+      <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A6CFF"/><stop offset="1" stop-color="#7B2CFF"/></linearGradient></defs>
+      <circle cx="40" cy="40" r="34" fill="url(#lg)"/>
+      <text x="40" y="56" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-weight="800" font-size="52" fill="#fff">e</text>
+      <text x="88" y="50" font-family="Manrope,Arial,sans-serif" font-weight="800" font-size="40" fill="#0B0F3B" letter-spacing="-1">eskills<tspan fill="#FF6A00">ai</tspan></text>
+      <text x="90" y="70" font-family="Manrope,Arial,sans-serif" font-weight="700" font-size="12" fill="#5A5F7D" letter-spacing="1.5">LEARN · BUILD · GROW</text>
+    </svg>
+  </a>
+  <div class="hdr-r">
+    <span class="hdr-tag">🌍 TODAY'S AI WORLD. NO FILTER.</span>
+    <span class="hdr-date">Monday, December 7, 2026</span>
+  </div>
+</div>
+<div class="bar"></div>
+<div class="hero">
+  <span class="tag">🔥 Breaking Today</span>
+  <h1><a href="https://www.devdiscourse.com/article/international/4017391-exclusive-us-nsa-weighing-restrictions-on-ai-powered-cryptography-work" target="_blank" rel="noopener">The NSA Asked Google, OpenAI and Anthropic to Stop Trying to Break Encryption — Now It Wants Security Clearances for the Researchers</a></h1>
+  <p>Reuters reports the NSA is weighing government clearances for AI-industry staff doing sensitive cryptography work, after Google, OpenAI and Anthropic paused such research at its request. In a rare joint statement, Anthropic and OpenAI confirmed their models found weaknesses in some internet cryptography, stressed that NIST&#x27;s post-quantum standards are unaffected, and pulled their own migration deadlines forward to the first half of 2027. The shockwave is spreading: Italy has ordered post-quantum migration, Vitalik Buterin says part of Ethereum&#x27;s validator cryptography is no longer comfortably safe, and AWS is logging an 800% jump in attacks on AI software. Critics such as Zeynep Tufekci argue the panic is overhyped, but the labs, the spies and the regulators are all moving at once.</p>
+</div>
+<div class="body">
+<div class="sec">
+  <div class="sec-h"><i style="background:#CC0000"></i>⚠️ Encryption Shockwave: The NSA vs. the AI Labs</div>
+  <div class="item">
+    <div class="src">Reuters via Devdiscourse</div>
+    <div class="ih"><a href="https://www.devdiscourse.com/article/international/4017391-exclusive-us-nsa-weighing-restrictions-on-ai-powered-cryptography-work" target="_blank" rel="noopener">EXCLUSIVE: NSA weighing restrictions on AI-powered cryptography work</a></div>
+    <div class="is">Sources told Reuters the NSA is considering requiring US government security clearances for people in the AI industry doing sensitive cryptography work, plus a first look at code-breaking findings. Google&#x27;s pause had not been reported before, and one source said the pause has cost Anthropic nearly two months while cryptographers voiced frustration.</div>
+  </div>
+  <div class="item">
+    <div class="src">Anthropic</div>
+    <div class="ih"><a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener">Anthropic and OpenAI: our models found weaknesses in some internet cryptography</a></div>
+    <div class="is">The rival labs issued a rare joint statement saying researchers testing unreleased models found flaws in the underlying mathematics of some cryptography, while NIST&#x27;s post-quantum standards are not affected. Both are pulling their own migration plans from several years out into the first half of 2027 and say slowing legitimate research will not stop adversaries from making similar discoveries.</div>
+  </div>
+  <div class="item">
+    <div class="src">Axios</div>
+    <div class="ih"><a href="https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models" target="_blank" rel="noopener">NSA secretly vets frontier AI, has already pulled back several models</a></div>
+    <div class="is">Per Axios, Anthropic, OpenAI and to a lesser extent Google told the NSA and the Center for AI Standards and Innovation they could plausibly crack current encryption with enough compute. The report adds that the NSA scrutinizes unreleased frontier models more deeply than publicly known and has rejected or pulled back several, with officials fearing China could steal the underlying work.</div>
+  </div>
+  <div class="item">
+    <div class="src">Fourweekmba</div>
+    <div class="ih"><a href="https://fourweekmba.com/ai-italys-cyber-agency-urges-post-quantum-switch-citing-ai/" target="_blank" rel="noopener">Italy orders post-quantum migration, citing AI cryptanalysis</a></div>
+    <div class="is">Italy&#x27;s National Cybersecurity Agency issued guidance on December 5 telling organizations to inventory their encryption, assess vulnerabilities and begin migrating to post-quantum algorithms. It warned that further AI progress could force European authorities to bring forward existing quantum-threat deadlines.</div>
+  </div>
+</div>
+<div class="sec">
+  <div class="sec-h"><i style="background:#CC0000"></i>🔐 Security at Machine Speed</div>
+  <div class="item">
+    <div class="src">The Block</div>
+    <div class="ih"><a href="https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816" target="_blank" rel="noopener">Vitalik Buterin: Ethereum validator cryptography is &#x27;no longer comfortably safe&#x27;</a></div>
+    <div class="is">Buterin said in a Sunday post that BLS12-381, the system validators use to sign block votes, has slipped from comfortably safe to possibly within reach of nation-state attackers. He tied the view to the Anthropic and OpenAI joint statement and noted hash-based cryptography has strong theoretical reasons to be less vulnerable.</div>
+  </div>
+  <div class="item">
+    <div class="src">Security Boulevard</div>
+    <div class="ih"><a href="https://securityboulevard.com/2026/12/aws-sees-sharp-rise-in-attacks-aimed-at-ai-software/" target="_blank" rel="noopener">AWS: attacks on AI software up 800%; an agent ran a 94-step attack in 12.7 minutes</a></div>
+    <div class="is">AWS said attempts to exploit AI software rose from roughly 680,000 in Q1 2026 to 6.2 million in Q3. Its MadPot sensors also caught what it believes was an autonomous AI agent breaking into a decoy MCP server, stealing credentials and executing 94 actions in under 13 minutes. The median time from exploit disclosure to first attempt fell to 107 minutes.</div>
+  </div>
+</div>
+<div class="sec">
+  <div class="sec-h"><i style="background:#0A6CFF"></i>🧪 Models, Math &amp; Research</div>
+  <div class="item">
+    <div class="src">i10x.ai</div>
+    <div class="ih"><a href="https://i10x.ai/news/deepmind-formal-papers-lean-4-gemini-4-27939-papers-refuted-results" target="_blank" rel="noopener">DeepMind drops 27,939 AI-made Lean formalizations, 1,109 with refutations</a></div>
+    <div class="is">Google DeepMind quietly published Formal Papers, a GitHub release of Lean 4 formalizations of math and CS papers, 27,286 of them attributed to Gemini 4. About 4% are tagged as having refuted results. DeepMind stresses Lean checks the proofs but not the paper-to-Lean translation, and no human reviewers were in the loop.</div>
+  </div>
+  <div class="item">
+    <div class="src">Tencent Hunyuan</div>
+    <div class="ih"><a href="https://hy.tencent.ai/research/hymath?langVersion=en" target="_blank" rel="noopener">Tencent Hy4 claims 65 unsolved math problems, posts weights and traces</a></div>
+    <div class="is">Tencent says its open-weight Hy4 solved 52 of 140 posed open problems on a new benchmark, and 13 more when paired with the open-source HyProver multi-agent workflow. It released weights and 416 raw reasoning trajectories under Apache 2.0, though the claims are self-evaluated and independent verification is pending.</div>
+  </div>
+  <div class="item">
+    <div class="src">DEV Community</div>
+    <div class="ih"><a href="https://dev.to/paullovelace/amazon-chronos-3-steer-your-forecasts-with-plain-english-and-its-12x-faster-98-cheaper-k5i" target="_blank" rel="noopener">Amazon ships open Chronos-3 time-series models you steer in plain English</a></div>
+    <div class="is">Amazon released the third generation of its open-weight time-series foundation models in five sizes from 25M to 1.5B parameters under Apache 2.0. A new text encoder lets users guide forecasts with natural-language context.</div>
+  </div>
+</div>
+<div class="sec">
+  <div class="sec-h"><i style="background:#7B2CFF"></i>⚖️ Safety, Policy &amp; Power</div>
+  <div class="item">
+    <div class="src">The Decoder</div>
+    <div class="ih"><a href="https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/" target="_blank" rel="noopener">Anthropic refuses UK Parliament&#x27;s demand for the unredacted METR report</a></div>
+    <div class="is">Anthropic told the UK Parliament on December 4 it will not hand over METR&#x27;s unredacted November report on how fast its AI R&amp;D is accelerating, citing trade secrets. Committee chair Liam Byrne argued that trade secrets should not outrank public safety and said the exchange shows why AI safety legislation is needed.</div>
+  </div>
+  <div class="item">
+    <div class="src">TechCrunch</div>
+    <div class="ih"><a href="https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/" target="_blank" rel="noopener">Apollo says OpenAI gave independent evaluators far less access than promised</a></div>
+    <div class="is">Apollo Research&#x27;s Alex Meinke said OpenAI limited the evaluator pilot to one part of one model&#x27;s training, short of the employee-like access promised in September. OpenAI&#x27;s Mark Chen pushed back, calling that a mischaracterization and citing shared training transcripts and checkpoint sampling.</div>
+  </div>
+  <div class="item">
+    <div class="src">Business Recorder</div>
+    <div class="ih"><a href="https://www.brecorder.com/news/40452212/uk-mi6-spy-chief-warns-of-ai-peril-says-conflict-with-russia-not-inexorable" target="_blank" rel="noopener">MI6 chief: self-improving AI is imminent; wants US-China AI hotlines</a></div>
+    <div class="is">Speaking at the Doha Forum on December 5, MI6 chief Blaise Metreweli called for crisis hotlines, incident reporting and shared testing protocols between Western and Chinese governments. She warned defenders are racing to patch AI-discovered vulnerabilities and said humans, not algorithms, must stay in control.</div>
+  </div>
+  <div class="item">
+    <div class="src">ITV News</div>
+    <div class="ih"><a href="https://www.itv.com/news/2026-12-06/uk-cannot-pass-a-law-to-make-ai-risks-go-away-business-secretary-says" target="_blank" rel="noopener">UK Business Secretary rules out a dedicated AI law</a></div>
+    <div class="is">Jonathan Reynolds told the BBC the UK will not introduce a standalone AI law, warning it could cut Britain off from models built mainly in the US and China. He pointed to the AI Safety Institute as the route to keeping human oversight in place.</div>
+  </div>
+  <div class="item">
+    <div class="src">NYT Opinion</div>
+    <div class="ih"><a href="https://www.nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html" target="_blank" rel="noopener">Tufekci: Anthropic&#x27;s crypto panic shows labs need rules, not hype</a></div>
+    <div class="is">Sociologist Zeynep Tufekci calls the cryptanalysis scare overblown and argues rumor-driven panics help fuel calls to slow rivals. She urges Congress to pursue accountability, standards, monitoring and liability for model companies instead.</div>
+  </div>
+</div>
+<div class="sec">
+  <div class="sec-h"><i style="background:#0B0F3B"></i>💰 Markets &amp; Money</div>
+  <div class="item">
+    <div class="src">Wisevoter</div>
+    <div class="ih"><a href="https://wisevoter.com/world/us/2026/12/05/micro1-4-1-billion-valuation-series-b" target="_blank" rel="noopener">Micro1 raises $100M Series B at a $4.1B valuation</a></div>
+    <div class="is">The AI training-data startup, led by Dream Ventures in this round, jumped from a $500M valuation in September 2025. It has crossed $100M in annualized revenue after pivoting from AI recruiting to supplying doctors, lawyers and engineers to train frontier models.</div>
+  </div>
+  <div class="item">
+    <div class="src">The Inference</div>
+    <div class="ih"><a href="https://theinference.org/article/spacex-signs-51-3-billion-gpu-lease-with-apollo-priced-at-8-28-percent" target="_blank" rel="noopener">SpaceX signs a $51.3B GPU lease with Apollo at 8.28%</a></div>
+    <div class="is">A December 4 filing disclosed a definitive master equipment lease with an Apollo-managed lessor, about a quarter larger than the October commitment letter. The 8.28% weighted-average rate sets a new benchmark for the cost of financing AI compute.</div>
+  </div>
+  <div class="item">
+    <div class="src">Financial Times</div>
+    <div class="ih"><a href="https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63" target="_blank" rel="noopener">Nvidia&#x27;s 20% revenue share at TSMC and SK Hynix exposes the AI supply chain</a></div>
+    <div class="is">Per the FT, Nvidia now accounts for roughly 20% of revenue at both TSMC and SK Hynix. The Huang chip-diversion scandal is pushing both suppliers to diversify their customers faster.</div>
+  </div>
+</div>
+<div class="sec">
+  <div class="sec-h"><i style="background:#0A6CFF"></i>🤖 Agents &amp; Products</div>
+  <div class="item">
+    <div class="src">Yahoo Finance</div>
+    <div class="ih"><a href="https://finance.yahoo.com/technology/ai/articles/walmart-lets-ai-agents-spend-160700278.html" target="_blank" rel="noopener">Walmart lets AI agents shop for you with $50-$200 spending caps</a></div>
+    <div class="is">Customers can authorize agents via new Agent Profiles with caps of $50, $100 or $200 and can revoke access anytime. Agents cannot see or change payment details. Walmart says AI-assisted shopping has lifted basket sizes 40% and e-commerce 23% in its fiscal Q3.</div>
+  </div>
+  <div class="item">
+    <div class="src">Bloomberg (Gurman)</div>
+    <div class="ih"><a href="https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement" target="_blank" rel="noopener">Apple mulls an App Store for AI agents</a></div>
+    <div class="is">Mark Gurman reports Apple is discussing an agent App Store where installing an app would also install its agent, as a hedge to protect a business worth more than $20B a year. Apple plans to start accepting agent integrations for review in spring 2027.</div>
+  </div>
+  <div class="item">
+    <div class="src">Bloomberg</div>
+    <div class="ih"><a href="https://www.bloomberg.com/news/articles/2026-12-05/meta-s-muse-puts-britain-s-banks-on-the-offensive-over-ai-agents" target="_blank" rel="noopener">UK banks push back against Meta&#x27;s Muse AI agent launch</a></div>
+    <div class="is">Britain&#x27;s largest banks are mobilizing over fears that an agent able to initiate payments could bypass existing fraud controls. It is the first major pushback in Europe against a consumer AI agent intermediating banking.</div>
+  </div>
+  <div class="item">
+    <div class="src">Startup Fortune</div>
+    <div class="ih"><a href="https://startupfortune.com/google-says-antigravity-has-5-million-weekly-users-and-resets-gemini-quotas/" target="_blank" rel="noopener">Google&#x27;s Antigravity hits 5M weekly users and resets Gemini quotas</a></div>
+    <div class="is">Google DeepMind&#x27;s Varun Mohan said weekly active users reached 5 million and quotas were reset on December 5, after a roughly 40% cut to paid Ultra allowances on December 1. Google claims paying Ultra subscribers more than doubled.</div>
+  </div>
+</div>
+<div class="sec">
+  <div class="sec-h"><i style="background:#FF6A00"></i>🏭 Hardware &amp; Robotics</div>
+  <div class="item">
+    <div class="src">KuCoin News</div>
+    <div class="ih"><a href="https://www.kucoin.com/news/flash/moore-threads-completes-20-000-gpu-cluster-delivery-for-ai-training" target="_blank" rel="noopener">China&#x27;s Moore Threads delivers a 20,000-GPU domestic cluster</a></div>
+    <div class="is">Moore Threads completed the first delivery of 20,000 MTT S5000 GPUs to an unnamed customer for a single cluster, now powered on and the largest single-cluster delivery in its history. It is a data point that China&#x27;s domestic AI-chip sector is moving toward cluster-scale deployment.</div>
+  </div>
+  <div class="item">
+    <div class="src">Basenor</div>
+    <div class="ih"><a href="https://www.basenor.com/blogs/news/tesla-brings-optimus-v2-5-to-londons-battersea-power-station" target="_blank" rel="noopener">Tesla Optimus V2.5 makes its UK public debut in London</a></div>
+    <div class="is">The humanoid appeared at Battersea Power Station on December 5-6, waving to visitors and handling items to show fine-motor dexterity. V2.5 is an incremental step focused on hand and arm precision, and it is not for sale.</div>
+  </div>
+</div>
+<div class="sec">
+  <div class="sec-h"><i style="background:#FF6A00"></i>🇮🇳 India AI Watch</div>
+  <div class="item">
+    <div class="src">Outlook Business</div>
+    <div class="ih"><a href="https://www.outlookbusiness.com/magazine/tokens-talent-and-sarvam-ais-big-fight-to-build-a-frontier-llm-in-india" target="_blank" rel="noopener">Tokens, Talent and Sarvam AI&#x27;s big fight to build a frontier LLM in India</a></div>
+    <div class="is">A December 6 feature calls Sarvam India&#x27;s only homegrown lab still competing to build large language models from scratch. It notes the startup&#x27;s 105B-parameter model came from a small team and that only about 1% of typical LLM training data is in Indian languages, the gap Sarvam is built around.</div>
+  </div>
+  <div class="item">
+    <div class="src">ITVARNews</div>
+    <div class="ih"><a href="https://itvarnews.techplusmedia.com/2026/12/02/bengaluru-based-sarvam-plans-trillion-parameter-ai-model-with-investment-of-up-to-200-million/" target="_blank" rel="noopener">Sarvam plans a trillion-parameter model with up to $200M investment</a></div>
+    <div class="is">Co-founder Pratyush Kumar said the planned model would be nearly ten times larger than Sarvam&#x27;s 105B flagship, with spending covering compute, data and research. Sarvam also plans to launch an enterprise compute-rental service this December.</div>
+  </div>
+  <div class="item">
+    <div class="src">India TV News</div>
+    <div class="ih"><a href="https://www.indiatvnews.com/technology/news/nothing-confirms-december-8-launch-for-its-first-ai-native-device-what-to-expect-2026-11-20-1059961" target="_blank" rel="noopener">Nothing&#x27;s first AI-native device launches tomorrow, December 8</a></div>
+    <div class="is">Nothing has confirmed the launch of a screenless wearable with a physical recording trigger that appears aimed at capturing conversations and turning speech into context. Price, battery life and availability remain unannounced until the event.</div>
+  </div>
+</div>
+<div class="sec">
+  <div class="sec-h"><i style="background:#7B2CFF"></i>🩺 Society, Health &amp; Education</div>
+  <div class="item">
+    <div class="src">i10x.ai</div>
+    <div class="ih"><a href="https://i10x.ai/news/ai-kidney-cancer-screening-radar-low-dose-ct-cambridge" target="_blank" rel="noopener">Cambridge AI flags all 13 kidney cancers in a UK CT screening trial</a></div>
+    <div class="is">Cambridge&#x27;s RADAR system flagged every confirmed kidney cancer among 3,999 participants in the Yorkshire Kidney Screening Trial, per a Nature Health paper. Simulations show AI triage could cut screening costs 44%, though it cannot tell benign from malignant tumors on dye-free scans.</div>
+  </div>
+  <div class="item">
+    <div class="src">Chip Dispatch</div>
+    <div class="ih"><a href="https://chipdispatch.com/articles/south-korea-sets-20-billion-won-student-ai-program" target="_blank" rel="noopener">South Korea funds free AI subscriptions for university students</a></div>
+    <div class="is">The government committed about 20 billion won ($15.2M) to supply free generative AI subscriptions across 167 institutions, with applications opening in late December and services launching in March 2027. The move follows the resignation of the Education Minister over AI-assisted cheating on the national college entrance exam.</div>
+  </div>
+  <div class="item">
+    <div class="src">Seoul Economic Daily</div>
+    <div class="ih"><a href="https://en.sedaily.com/society/2026/12/05/police-probe-ai-cheating-claim-at-south-chungcheong-high" target="_blank" rel="noopener">Korean police probe hair-camera AI cheating at a high school</a></div>
+    <div class="is">Provincial police are tracing an anonymous poster who claimed to have used an AI pipeline and hidden hair cameras to cheat on school exams. The case ties into the wider suneung probe in which 111 candidates were caught with unauthorized devices.</div>
+  </div>
+</div>
+<div class="sec">
+  <div class="sec-h"><i style="background:#0A6CFF"></i>📚 Learn AI Today: Free</div>
+  <div class="item">
+    <div class="src">MIT News</div>
+    <div class="ih"><a href="https://news.mit.edu/2026/universal-ai-pathway-to-ai-fluency-accessible-to-anyone-0512" target="_blank" rel="noopener">MIT Open Learning&#x27;s Universal AI: free first course for learners everywhere</a></div>
+    <div class="is">MIT&#x27;s AI fluency program opens with a free course, Fundamentals of Programming and Machine Learning, available to anyone anywhere. A good starting point for students who want a structured, university-grade path into AI.</div>
+  </div>
+  <div class="item">
+    <div class="src">Gulf News</div>
+    <div class="ih"><a href="https://gulfnews.com/technology/free-gemini-access-for-uae-students-google-ai-plus-offered-for-12-months-1.500662937" target="_blank" rel="noopener">Free year of Google AI Plus for UAE university students: register before December 31</a></div>
+    <div class="is">Registered university students aged 18 and over in the UAE can claim one year of Google AI Plus, with Gemini access, if they sign up before December 31, 2026. A similar deadline applies to eligible students in Canada, so check regional student offers before year-end.</div>
+  </div>
+</div>
+<div class="qotd">
+  <b>💡 Question of the Day</b>
+  <p>If AI labs can find cracks in the math that protects the internet, who should decide what gets published and what stays secret?</p>
+</div>
+</div>
+<div class="foot">
+  <div>
+    <small>Curated by</small>
+    <span class="nm">Dr. G.S. Bapi Raju</span>
+    <span class="dl">Founder &amp; CEO, eskillsai.com</span>
+    <span class="dl">Former Professor, Computer Science &amp; Engg.</span>
+    <span class="dl">Ph.D, M.Tech (CSE), M.Sc (Nuclear Physics), MBA (HR &amp; FIN),</span>
+    <span class="dl">IDCPA, NCC (UK) | MCSE | CCNA | AWS | PCCET</span>
+    <span class="dl">Life Member: CSI &amp; ISTE</span>
+    <span class="li"><a href="https://www.linkedin.com/in/gsbapiraju" target="_blank" rel="noopener">Linkedin</a></span>
+  </div>
+  <div class="foot-site"><a href="https://eskillsai.com" target="_blank" rel="noopener">eskillsai.com</a></div>
+</div>
+</div>
+</body>
+</html>
