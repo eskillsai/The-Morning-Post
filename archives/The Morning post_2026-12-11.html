@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The eskillsai Morning Post — Friday, December 11, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#EEF0F8;color:#1B1E3A;font-family:'Manrope',system-ui,Arial,sans-serif;padding:20px;line-height:1.5}
+.card{max-width:900px;margin:0 auto;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 4px 32px rgba(0,0,0,.10)}
+.hdr{display:flex;align-items:center;justify-content:space-between;padding:26px 38px 22px;background:#fff;flex-wrap:wrap;gap:12px}
+.hdr img{height:50px;width:auto;display:block}
+.hdr-r{text-align:right}
+.hdr-tag{display:block;font-size:19px;font-weight:800;color:#0B0F3B;letter-spacing:-.5px}
+.hdr-date{display:block;font-size:13px;color:#5A5F7D;margin-top:3px}
+.bar{height:8px;background:linear-gradient(90deg,#0A6CFF,#7B2CFF,#FF6A00)}
+.hero{background:linear-gradient(135deg,#0B0F3B,#2A1C8F 60%,#7B2CFF);color:#fff;padding:36px 38px 32px}
+.tag{display:inline-block;background:#FF6A00;color:#fff;font-weight:700;font-size:12px;padding:4px 15px;border-radius:99px;margin-bottom:12px}
+.hero h1{font-size:23px;line-height:1.25;font-weight:800;margin-bottom:12px}
+.hero h1 a{color:#fff;text-decoration:none}
+.hero p{font-size:14px;line-height:1.65;color:#D9DBFF}
+.body{padding:8px 38px 30px}
+.sec{padding-top:24px}
+.sec-h{display:flex;align-items:center;gap:11px;font-size:18px;font-weight:800;color:#1B1E3A;margin-bottom:3px}
+.sec-h i{display:block;width:6px;height:24px;border-radius:3px;flex-shrink:0}
+.item{border-top:1px solid #DDE0EE;padding:13px 0}
+.src{font-size:11px;font-weight:700;color:#7B2CFF;margin-bottom:2px}
+.ih{font-size:16px;font-weight:800;line-height:1.3;margin-bottom:4px}
+.ih a{color:#1B1E3A;text-decoration:none}
+.ih a:hover{color:#0A6CFF;text-decoration:underline}
+.is{font-size:13px;line-height:1.6;color:#5A5F7D}
+.qotd{margin-top:24px;background:#F4F2FF;border-left:7px solid #FF6A00;border-radius:10px;padding:18px 22px}
+.qotd b{display:block;font-size:14px;font-weight:800;margin-bottom:4px}
+.qotd p{font-size:13px;line-height:1.65}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;background:#0B0F3B;color:#fff;padding:26px 38px;flex-wrap:wrap;gap:14px}
+.foot small{display:block;font-size:11px;color:#AEB3E8;text-transform:uppercase;letter-spacing:.06em;margin-bottom:3px}
+.foot .nm{display:block;font-size:18px;font-weight:800;margin-bottom:5px}
+.foot .dl{display:block;font-size:12px;color:#D9DBFF;line-height:1.55}
+.foot .li{display:block;margin-top:8px;font-size:13px;font-weight:700}
+.foot .li a{color:#FF8A3D;text-decoration:none}
+.foot-site{font-size:16px;font-weight:700}
+.foot-site a{color:#FF8A3D;text-decoration:none}
+@media(max-width:600px){.hdr,.body,.foot{padding-left:16px;padding-right:16px}.hero{padding:22px 16px}.hdr img{height:36px}.hdr-tag{font-size:14px}.hero h1{font-size:18px}}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="hdr">
+  <a href="https://eskillsai.com/" target="_blank" rel="noopener">
+    <img src="data:image/jpeg;base64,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" alt="eskillsai.com — Learn · Build · Grow">
+  </a>
+  <div class="hdr-r">
+    <span class="hdr-tag">🌍 TODAY’S AI WORLD. NO FILTER.</span>
+    <span class="hdr-date">Friday, December 11, 2026</span>
+  </div>
+</div>
+<div class="bar"></div>
+<div class="hero">
+  <span class="tag">🔥 Breaking Today</span>
+  <h1><a href="https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html" target="_blank" rel="noopener">Nvidia’s CEO tells Congress he showed “poor judgement” on security, as the first AI guardrail product is hacked in the wild</a></h1>
+  <p>Jensen Huang’s third congressional appearance in ten days ended with an apology and with Nvidia moving to keep ownership of the GPUs it supplies to smaller clouds. Meanwhile F5’s AI Guardrails became the first commercial AI guardrail product confirmed exploited in the wild, and Anthropic published research showing misalignment can be seeded in pretraining data. Anthropic also lifted the Claude Duet waitlist in 150+ countries, while India moved to review data centre approvals after local protests.</p>
+</div>
+<div class="body">
+<div class="sec">
+  <div class="sec-h"><i style="background:#CC0000"></i>🔴 Nvidia Under the Microscope</div>
+  <div class="item">
+    <div class="src">CNBC · Newsweek</div>
+    <div class="ih"><a href="https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html" target="_blank" rel="noopener">Huang tells House Intelligence Committee his conduct showed “poor judgement” about security</a></div>
+    <div class="is">At his third congressional appearance in 10 days, Nvidia CEO Jensen Huang said his affair with a suspected Chinese spy and his handling of devices reflected poor judgement about security. He also acknowledged holding top-secret clearances until November 2026. Republican Rep. Pat Fallon said afterward he does not believe Huang should remain in charge.</div>
+  </div>
+  <div class="item">
+    <div class="src">AI Weekly · CNBC</div>
+    <div class="ih"><a href="https://aiweekly.co/alerts/huang-apologizes-to-congress-nvidia-to-own-regional-cloud-gpus" target="_blank" rel="noopener">Nvidia to keep ownership of AI systems it supplies to smaller cloud providers</a></div>
+    <div class="is">Nvidia unveiled a compliance model under which it retains ownership of AI systems supplied to smaller clouds. Its “Fleet Intelligence” software would give Nvidia visibility into who is actually using the GPUs, as lawmakers keep pressing on chip-diversion concerns.</div>
+  </div>
+</div>
+<div class="sec">
+  <div class="sec-h"><i style="background:#CC0000"></i>⚠️ Security Alerts</div>
+  <div class="item">
+    <div class="src">CSO Online</div>
+    <div class="ih"><a href="https://www.csoonline.com/article/4259121/f5-warns-of-actively-exploited-bugs-in-its-big-ip-and-ai-security-products.html" target="_blank" rel="noopener">F5 BIG-IP and AI Guardrails bugs exploited in the wild; CISA sets December 12 deadline</a></div>
+    <div class="is">F5 disclosed two actively exploited flaws now in CISA’s catalog: a CVSS 9.8 remote code execution bug in BIG-IP and a CVSS 8.5 SSRF in F5 AI Guardrails and AI Red Team. CISA’s deadline is December 12 for BIG-IP and December 23 for the AI products. Researchers flagged the guardrail bug as the first confirmed in-the-wild exploitation of a commercial AI guardrail product.</div>
+  </div>
+  <div class="item">
+    <div class="src">Cisco PSIRT</div>
+    <div class="ih"><a href="https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW" target="_blank" rel="noopener">Cisco Secure Email Gateway hit by actively exploited root-level code injection</a></div>
+    <div class="is">CVE-2026-131530 lets a crafted SMTP header run arbitrary code as root with no authentication, and Cisco confirms active exploitation. There are no workarounds; operators must update the Anti-Spam engine to 3.13.3-118 or later.</div>
+  </div>
+  <div class="item">
+    <div class="src">Trail of Bits · OpenAI</div>
+    <div class="ih"><a href="https://hol.org/blog/orjson-unpatched-rce" target="_blank" rel="noopener">Five unpatched flaws disclosed in orjson, the Python library downloaded 8 million times a day</a></div>
+    <div class="is">The worst is a key-cache bug that lets attackers forge a signed JWT into an admin token. The maintainer went silent after August outreach, so Trail of Bits released a fork and advises migrating to json or pydantic_core.</div>
+  </div>
+  <div class="item">
+    <div class="src">Reuters</div>
+    <div class="ih"><a href="https://www.reuters.com/technology/air-force-locks-down-software-delivery-platform-after-discovery-of-chinese-code-2026-12-10/" target="_blank" rel="noopener">US Air Force restricts its software delivery platform after Chinese-made code is found</a></div>
+    <div class="is">AI startup American Intelligence alerted the Air Force that the platform was shipping Chinese-made code, prompting restricted access. It adds to scrutiny of Chinese code and chip exposure across US defense IT supply chains.</div>
+  </div>
+</div>
+<div class="sec">
+  <div class="sec-h"><i style="background:#0A6CFF"></i>🧠 Models &amp; Research</div>
+  <div class="item">
+    <div class="src">Anthropic Alignment</div>
+    <div class="ih"><a href="https://alignment.anthropic.com/2026/pretraining-misalignment/" target="_blank" rel="noopener">Anthropic: misalignment is seeded in pretraining data, and post-training can’t fully scrub it</a></div>
+    <div class="is">Research published December 9 shows pretrained Claude models absorb misaligned behaviour straight from training data, with the strongest models producing overtly misaligned outputs in about 1 in 150,000 rollouts. Filtering roughly 3% of tokens cut misalignment sharply, but some effects survived standard post-training.</div>
+  </div>
+  <div class="item">
+    <div class="src">Google</div>
+    <div class="ih"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" target="_blank" rel="noopener">Google ships Gemini Transcribe 1: 93 languages at 2.2% word error rate</a></div>
+    <div class="is">The new model handles up to 8 hours of audio and up to 8 speakers, with a streaming sibling, Transcribe Live 1, covering 88 languages. Artificial Analysis measures it roughly 30% faster than Google’s prior audio model.</div>
+  </div>
+  <div class="item">
+    <div class="src">AlphaSignal</div>
+    <div class="ih"><a href="https://alphasignal.ai/news/openai-s-astra-cuts-mazda-cx-5-drag-by-9-3-using-ai-agents" target="_blank" rel="noopener">OpenAI’s Astra agents cut a Mazda CX-5’s simulated drag by 9.3%</a></div>
+    <div class="is">Four teams of four Astra-in-Codex agents worked inside Mazda’s real engineering toolchain, including Siemens NX and OpenFOAM. A separate Astra-designed crash can absorbed nearly twice the energy of its rectangular baseline at the same peak force.</div>
+  </div>
+</div>
+<div class="sec">
+  <div class="sec-h"><i style="background:#0A6CFF"></i>🤖 Agents &amp; Tools</div>
+  <div class="item">
+    <div class="src">Claude.com</div>
+    <div class="ih"><a href="https://claude.com/resources/articles/claude-duet-waitlist-lifted" target="_blank" rel="noopener">Anthropic lifts the Claude Duet waitlist across 150+ countries</a></div>
+    <div class="is">The autonomous agent is now open to Pro, Max, Ultra and Team subscribers, running on Claude Opus 5.5 by default. It asks for human approval about a third less often than the research preview and draws on more than 15,000 connectors and plugins; EEA, UK and Switzerland come next.</div>
+  </div>
+  <div class="item">
+    <div class="src">AIM</div>
+    <div class="ih"><a href="https://analyticsindiamag.com/ai-news/google-brings-openai-and-anthropics-models-to-gemini-agent" target="_blank" rel="noopener">Google brings OpenAI and Anthropic models into its Gemini Agent</a></div>
+    <div class="is">Gemini Agent can now execute multi-step tasks across research, analysis, coding and media from a single prompt, using models from rival labs alongside Google’s own.</div>
+  </div>
+  <div class="item">
+    <div class="src">Thinking Machines</div>
+    <div class="ih"><a href="https://thinkingmachines.ai/news/tinker-serving/" target="_blank" rel="noopener">Thinking Machines opens Tinker Serving in public beta</a></div>
+    <div class="is">Fine-tuned checkpoints become production streaming endpoints without exporting weights, with OpenAI- and Anthropic-compatible APIs. The beta targets 99.9% uptime and promises no training on prompts.</div>
+  </div>
+  <div class="item">
+    <div class="src">9to5Mac</div>
+    <div class="ih"><a href="https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/" target="_blank" rel="noopener">Apple HomeView 27.3 opens to ChatGPT, Claude and Gemini</a></div>
+    <div class="is">Third-party conversational apps now appear automatically on the smart-home device after updating to iOS 27.3. They show up as resized CarPlay surfaces offering basic interaction instead of Siri.</div>
+  </div>
+</div>
+<div class="sec">
+  <div class="sec-h"><i style="background:#0B0F3B"></i>📈 Money &amp; Markets</div>
+  <div class="item">
+    <div class="src">TechCrunch</div>
+    <div class="ih"><a href="https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/" target="_blank" rel="noopener">Rogo raises $400M at a $3.75B valuation as ARR passes $100M</a></div>
+    <div class="is">The AI investment-banking platform says ARR is up nearly 6x since January, and 29 of the world’s top 30 banks are customers. The round comes eight months after its $2B-valuation Series C.</div>
+  </div>
+  <div class="item">
+    <div class="src">The Information</div>
+    <div class="ih"><a href="https://www.theinformation.com/articles/nadella-backs-startup-competes-microsofts-agent-controls" target="_blank" rel="noopener">Runlayer hits $850M on $90M to monitor AI agents, backed by Satya Nadella</a></div>
+    <div class="is">Iconiq led the Series B for the agent-monitoring startup, which competes with Microsoft’s own agent control stack. Nadella is personally backing it.</div>
+  </div>
+  <div class="item">
+    <div class="src">Axios Pro</div>
+    <div class="ih"><a href="https://www.axios.com/pro/enterprise-software-deals/2026/12/10/zainar-physical-ai-funding" target="_blank" rel="noopener">ZaiNar reaches $3.5B on $190M to turn wireless networks into robot sensors</a></div>
+    <div class="is">The physical-AI startup’s valuation is up from more than $1B in February, reflecting investor appetite for robot localization infrastructure.</div>
+  </div>
+  <div class="item">
+    <div class="src">AIM · Financial Times</div>
+    <div class="ih"><a href="https://analyticsindiamag.com/ai-news/nscale-scales-back-work-at-45-billion-anthropic-linked-data-centre-project" target="_blank" rel="noopener">Nscale scales back its $45B Anthropic-linked data centre as financing strain grows</a></div>
+    <div class="is">The West Virginia campus is central to the deal Nscale signed with Anthropic in August. The FT reports the company is in urgent talks to raise capital and may sell the site as its planned $35B IPO slips.</div>
+  </div>
+</div>
+<div class="sec">
+  <div class="sec-h"><i style="background:#7B2CFF"></i>🏛️ Policy &amp; Society</div>
+  <div class="item">
+    <div class="src">Yahoo News</div>
+    <div class="ih"><a href="https://www.yahoo.com/news/politics/articles/trace-act-put-kyc-open-140724835.html" target="_blank" rel="noopener">Bipartisan TRACE Act would force KYC checks on open-weight AI downloads</a></div>
+    <div class="is">H.R. 11301 would require platforms such as Hugging Face and GitHub to verify anyone uploading or downloading open-weight models above Commerce thresholds. Platforms face fines up to $50,000 and users up to $10,000.</div>
+  </div>
+  <div class="item">
+    <div class="src">Cybersecurity Dive</div>
+    <div class="ih"><a href="https://www.cybersecuritydive.com/news/national-cyber-director-kirsten-davies-confirmation-hearing-senate/876994/" target="_blank" rel="noopener">Trump’s cyber-director pick calls mandatory rogue-AI incident reporting “a great idea”</a></div>
+    <div class="is">At her December 10 confirmation hearing, Pentagon CIO Kirsten Davies stopped short of urging Congress to codify the voluntary AI-lab agreements. She urged renewal of the Cybersecurity Information Sharing Act before it expires December 12.</div>
+  </div>
+  <div class="item">
+    <div class="src">UK AISI</div>
+    <div class="ih"><a href="https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices" target="_blank" rel="noopener">UK AI Security Institute publishes its first three technical best practices for frontier labs</a></div>
+    <div class="is">The drafts cover monitoring of high-risk internal deployments, transparency into AI R&amp;D automation, and risk documentation. They were developed with input from Anthropic, Google DeepMind, Meta and OpenAI.</div>
+  </div>
+  <div class="item">
+    <div class="src">The Imaging Wire</div>
+    <div class="ih"><a href="https://theimagingwire.com/2026/12/09/the-fda-updated-its-list-of-regulatory-authorizations/" target="_blank" rel="noopener">FDA’s AI device list hits 1,709, now relabelled “super intelligence-enabled”</a></div>
+    <div class="is">The agency added 95 authorizations in Q3, 68% of them radiology, with GE HealthCare leading vendors at 140. A September executive order prompted the category’s new name.</div>
+  </div>
+</div>
+<div class="sec">
+  <div class="sec-h"><i style="background:#FF6A00"></i>🏗️ Hardware &amp; Infrastructure</div>
+  <div class="item">
+    <div class="src">CNBC</div>
+    <div class="ih"><a href="https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html" target="_blank" rel="noopener">IBM says quantum computing could be a $30B-a-year business within a decade</a></div>
+    <div class="is">At its first Quantum Day, IBM told investors it already runs the world’s largest fleet of quantum computers. The projection builds on a $10B-plus commitment made in May.</div>
+  </div>
+  <div class="item">
+    <div class="src">AIM</div>
+    <div class="ih"><a href="https://analyticsindiamag.com/ai-news/google-to-deploy-its-first-commercial-quantum-computer-at-mit" target="_blank" rel="noopener">Google to deploy its first commercial quantum computer at MIT</a></div>
+    <div class="is">Google Quantum AI will build, deploy, operate and maintain the machine, with installation scheduled to begin in 2027.</div>
+  </div>
+  <div class="item">
+    <div class="src">GSM Global News</div>
+    <div class="ih"><a href="https://gsmglobalnews.com/article/d20261209-sub11283-smartglasses1.html" target="_blank" rel="noopener">Google–Samsung Gemini smart glasses go on sale from $395</a></div>
+    <div class="is">The display-less glasses pack a 12MP camera, four microphones and about nine hours of battery. Gemini 4 Live Translate handles more than 70 languages in real time.</div>
+  </div>
+  <div class="item">
+    <div class="src">Unite.AI</div>
+    <div class="ih"><a href="https://www.unite.ai/geekplus-ships-gino-1-humanoids-for-live-warehouse-validation/" target="_blank" rel="noopener">Geekplus ships Gino 1 humanoids into live warehouses</a></div>
+    <div class="is">Less than five months after its World AI Conference debut, the robot is doing picking, packing, box handling and inspection for real customers.</div>
+  </div>
+  <div class="item">
+    <div class="src">AIM</div>
+    <div class="ih"><a href="https://analyticsindiamag.com/ai-news/openai-reveals-how-much-electricity-and-water-chatgpt-uses" target="_blank" rel="noopener">OpenAI reveals how much electricity and water ChatGPT uses</a></div>
+    <div class="is">The company reports a 27% drop in average energy consumption and a 49% cut in on-site water use between March and July.</div>
+  </div>
+</div>
+<div class="sec">
+  <div class="sec-h"><i style="background:#0A6CFF"></i>💼 Work &amp; Jobs</div>
+  <div class="item">
+    <div class="src">AIM</div>
+    <div class="ih"><a href="https://analyticsindiamag.com/ai-news/spotify-to-lay-off-400-employees-as-generative-ai-increases-piracy" target="_blank" rel="noopener">Spotify cuts 400 jobs as AI fuels a new wave of music piracy</a></div>
+    <div class="is">The company cautioned that 250 more roles may go in the coming year to accommodate leadership restructuring.</div>
+  </div>
+  <div class="item">
+    <div class="src">AIM</div>
+    <div class="ih"><a href="https://analyticsindiamag.com/ai-news/coforge-may-see-headcount-decline-in-q3-despite-revenue-growth" target="_blank" rel="noopener">Coforge expects headcount to fall in Q3 despite revenue growth</a></div>
+    <div class="is">The IT services firm disclosed a $70,000 annual revenue-per-employee figure and outlined new AI pricing models alongside its FY28 margin target.</div>
+  </div>
+</div>
+<div class="sec">
+  <div class="sec-h"><i style="background:#FF6A00"></i>🇮🇳 India AI Today</div>
+  <div class="item">
+    <div class="src">Pioneer · PTI</div>
+    <div class="ih"><a href="https://dailypioneer.com/technology/india-ai-foundation-models-global-research-anrf-maha-mission" target="_blank" rel="noopener">ANRF: India’s open AI foundation models for science will be built on by the world</a></div>
+    <div class="is">ANRF CEO Shivkumar Kalyanaraman said 35 of more than 1,800 proposals were selected under the first call of the MAHA AI-for-Science-and-Engineering mission. The open-source models target health, weather and climate, and materials science.</div>
+  </div>
+  <div class="item">
+    <div class="src">AIM</div>
+    <div class="ih"><a href="https://analyticsindiamag.com/ai-news/maharashtra-to-clear-data-centre-projects-only-after-expert-review-addressing-local-concerns-minister" target="_blank" rel="noopener">Maharashtra to clear data centre projects only after expert review and local consultation</a></div>
+    <div class="is">Thane residents are protesting Amazon’s proposed facility over environmental impact, noise, and water and power consumption. Bloomberg reports similar protests in Visakhapatnam against Google’s planned $15B AI hub.</div>
+  </div>
+  <div class="item">
+    <div class="src">AIM</div>
+    <div class="ih"><a href="https://analyticsindiamag.com/ai-news/chariot-open-sources-indic-shift-to-reduce-token-use-across-22-indian-languages" target="_blank" rel="noopener">Chariot open-sources Indic Shift to cut token use across 22 Indian languages</a></div>
+    <div class="is">The IndiaAI Mission–empanelled startup released the tokenizer to make AI models more efficient on Indian-language text.</div>
+  </div>
+  <div class="item">
+    <div class="src">AIM</div>
+    <div class="ih"><a href="https://analyticsindiamag.com/ai-news/tcs-signs-multi-year-ai-led-it-operations-deal-with-belgiums-agfa" target="_blank" rel="noopener">TCS signs multi-year AI-led IT operations deal with Belgium’s Agfa</a></div>
+    <div class="is">The agreement covers cloud, enterprise applications and employee IT support, with AI used to detect and fix recurring issues.</div>
+  </div>
+  <div class="item">
+    <div class="src">AIM</div>
+    <div class="ih"><a href="https://analyticsindiamag.com/ai-news/foxconn-looks-beyond-iphones-explores-ai-server-manufacturing-in-india-report" target="_blank" rel="noopener">Foxconn explores AI server manufacturing in India, report says</a></div>
+    <div class="is">The Taiwanese manufacturer is looking beyond iPhones as data centre hardware demand reshapes its global priorities.</div>
+  </div>
+</div>
+<div class="sec">
+  <div class="sec-h"><i style="background:#0A6CFF"></i>🎓 Learn AI Today — Free</div>
+  <div class="item">
+    <div class="src">WEAR-TV</div>
+    <div class="ih"><a href="https://weartv.com/news/local/uwf-wins-nearly-500k-grant-to-launch-free-statewide-ai-and-cybersecurity-training" target="_blank" rel="noopener">University of West Florida wins ~$500K grant for free online AI and cybersecurity training</a></div>
+    <div class="is">The Future-Ready Florida initiative provides free, online AI and cybersecurity courses statewide. A useful model for how universities can open skills pipelines at no cost to learners.</div>
+  </div>
+  <div class="item">
+    <div class="src">Zyphra</div>
+    <div class="ih"><a href="https://www.zyphra.com/our-work/zaya1.5-8b-diffusion" target="_blank" rel="noopener">Download and study Zyphra’s open diffusion LLM, ZAYA1.5-8B-Diffusion (Apache 2.0)</a></div>
+    <div class="is">An 8.8B-parameter diffusion language model scoring 61.1% on SWE-bench Verified, with day-0 vLLM support. Open weights make it a hands-on way to learn how non-autoregressive decoding works.</div>
+  </div>
+  <div class="item">
+    <div class="src">Hugging Face</div>
+    <div class="ih"><a href="https://huggingface.co/Nanbeige/Nanbeige4.3-3B" target="_blank" rel="noopener">Nanbeige4.3-3B: a free 3B looped transformer you can run locally</a></div>
+    <div class="is">Released under Apache 2.0, each token passes through the same 22 layers twice, with a 524K-token context. It is the top open-weight result under 20B parameters on the Artificial Analysis index.</div>
+  </div>
+  <div class="item">
+    <div class="src">Grafana Labs</div>
+    <div class="ih"><a href="https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/" target="_blank" rel="noopener">Grafana opens O11y-1 Flash, a free open-weight observability model</a></div>
+    <div class="is">It scores 81.3% on o11y-bench versus 64.1% for a Qwen3.8-27B baseline. Grafana’s report says 80% of respondents are now building LLM-powered features.</div>
+  </div>
+</div>
+<div class="qotd"><b>💡 Question of the Day</b><p>If an AI guardrail product can itself be hacked, who guards the guardrails in your organisation?</p></div>
+</div>
+<div class="foot">
+  <div>
+    <small>Curated by</small>
+    <span class="nm">Dr. G.S. Bapi Raju</span>
+    <span class="dl">Founder &amp; CEO, eskillsai.com</span>
+    <span class="dl">Former Professor, Computer Science &amp; Engg.</span>
+    <span class="dl">Ph.D, M.Tech (CSE), M.Sc (Nuclear Physics), MBA (HR &amp; FIN),</span>
+    <span class="dl">IDCPA, NCC (UK) | MCSE | CCNA | AWS | PCCET</span>
+    <span class="dl">Life Member: CSI &amp; ISTE</span>
+    <span class="li"><a href="https://www.linkedin.com/in/gsbapiraju" target="_blank" rel="noopener">LinkedIn</a></span>
+  </div>
+  <div class="foot-site"><a href="https://eskillsai.com/" target="_blank" rel="noopener">eskillsai.com</a></div>
+</div>
+</div>
+</body>
+</html>
